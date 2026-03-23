@@ -1,0 +1,74 @@
+/* Se aplica a todos los elementos para eliminar márgenes y rellenos por defecto */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Hace más fácil controlar tamaños */
+}
+
+/* Estilo general del cuerpo */
+body {
+  font-family: Arial, sans-serif; /* Tipo de letra */
+  background-color: #f4f6f9; /* Fondo gris claro */
+  color: #222; /* Color del texto */
+  line-height: 1.6; /* Espacio entre líneas */
+}
+
+/* Encabezado superior */
+header {
+  background-color: #0d47a1; /* Fondo azul */
+  color: white; /* Texto blanco */
+  text-align: center; /* Centrar contenido */
+  padding: 40px 20px; /* Espaciado interior */
+}
+
+/* Contenedor principal */
+main {
+  width: 90%; /* Ocupa el 90% del ancho */
+  max-width: 1000px; /* Máximo ancho */
+  margin: 30px auto; /* Centrado horizontal */
+}
+
+/* Estilo común para las secciones principales */
+.presentacion,
+.cursos {
+  background: white; /* Fondo blanco */
+  padding: 25px; /* Espacio interior */
+  border-radius: 10px; /* Bordes redondeados */
+  margin-bottom: 25px; /* Separación inferior */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); /* Sombra */
+}
+
+/* Estilo para los títulos h2 */
+h2 {
+  margin-bottom: 15px; /* Separación inferior */
+  color: #0d47a1; /* Color azul */
+}
+
+/* Contenedor de las tarjetas de cursos */
+.tarjetas {
+  display: flex; /* Coloca las tarjetas en fila */
+  gap: 20px; /* Espacio entre tarjetas */
+  flex-wrap: wrap; /* Permite bajar tarjetas si no caben */
+}
+
+/* Estilo individual de cada tarjeta */
+.tarjeta {
+  flex: 1; /* Hace que se repartan el espacio */
+  min-width: 220px; /* Ancho mínimo */
+  background-color: #eaf2fb; /* Fondo azul claro */
+  padding: 20px; /* Espacio interior */
+  border-radius: 8px; /* Bordes redondeados */
+}
+
+/* Espacio debajo del título de cada tarjeta */
+.tarjeta h3 {
+  margin-bottom: 10px;
+}
+
+/* Pie de página */
+footer {
+  background-color: #0d47a1; /* Fondo azul */
+  color: white; /* Texto blanco */
+  text-align: center; /* Texto centrado */
+  padding: 15px; /* Espacio interior */
+}
